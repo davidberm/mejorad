@@ -1,0 +1,777 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101210">
+
+    <title>FORMA — Beyond Ordinary Care</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module" src="script.js"></script>
+
+</head>
+
+<body>
+
+    <!-- INTRO CINEMATOGRÁFICA -->
+
+    <div class="intro" id="intro">
+
+        <div class="intro-logo">FORMA<span>.</span></div>
+
+        <p>BEYOND ORDINARY CARE</p>
+
+        <div class="loading-line"></div>
+
+        <button id="skipIntro">Saltar introducción ↗</button>
+
+    </div>
+
+
+    <!-- PROGRESO DE NAVEGACIÓN -->
+
+    <div id="progress"></div>
+
+
+    <!-- MENÚ PRINCIPAL -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            FORMA<span>.</span>
+        </a>
+
+        <nav>
+
+            <a href="#home">Inicio</a>
+
+            <a href="#collection">Colecciones</a>
+
+            <a href="#experience">Experiencia</a>
+
+            <a href="#story">Nosotros</a>
+
+        </nav>
+
+        <button class="bag-button" id="openCart">
+
+            BOLSA
+
+            <span id="cartCount">0</span>
+
+            ↗
+
+        </button>
+
+    </header>
+
+
+    <main>
+
+        <!-- UNIVERSO CINEMATOGRÁFICO -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-grid"></div>
+
+            <div class="ambient-light"></div>
+
+            <div class="hero-word" id="heroWord">
+
+                CONTROL
+
+            </div>
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+
+                    <span class="status-dot"></span>
+
+                    THE PERSONAL CARE EXPERIENCE
+
+                </div>
+
+                <p id="heroCategory">01 / HAIR STYLING</p>
+
+                <h1 id="heroName">Matte Clay.</h1>
+
+                <p class="hero-description" id="heroDescription">
+
+                    Define tu estilo. Acabado natural,
+                    textura y personalidad.
+
+                </p>
+
+                <div class="product-tags" id="heroTags"></div>
+
+                <div class="hero-price" id="heroPrice">
+
+                    $14.90
+
+                </div>
+
+                <button class="primary" id="heroAdd">
+
+                    Añadir a bolsa
+
+                    <span>↗</span>
+
+                </button>
+
+                <button class="text-button" id="heroExplore">
+
+                    Explorar producto en 3D ↗
+
+                </button>
+
+            </div>
+
+
+            <!-- ESCENARIO 3D -->
+
+            <div class="hero-visual" id="heroVisual">
+
+                <canvas id="heroCanvas"></canvas>
+
+                <div class="visual-caption">
+
+                    INTERACTIVE OBJECT / DRAG TO ROTATE
+
+                </div>
+
+            </div>
+
+
+            <!-- CARACTERÍSTICAS LATERALES -->
+
+            <div class="hero-specs">
+
+                <span>THE DETAILS</span>
+
+                <strong id="heroSize">80 G</strong>
+
+                <div class="spec-line"></div>
+
+                <p id="heroFeature">
+
+                    Acabado mate
+
+                </p>
+
+                <small>DESIGNED FOR YOUR ROUTINE.</small>
+
+            </div>
+
+
+            <!-- NAVEGACIÓN ENTRE PRODUCTOS -->
+
+            <div class="hero-controls">
+
+                <button id="previous" aria-label="Anterior">
+
+                    ←
+
+                </button>
+
+                <div class="thumbnails" id="thumbnails"></div>
+
+                <button id="next" aria-label="Siguiente">
+
+                    →
+
+                </button>
+
+                <div id="slideNumber">01 / 06</div>
+
+            </div>
+
+            <a class="scroll-label" href="#collection">
+
+                SCROLL TO EXPLORE ↓
+
+            </a>
+
+        </section>
+
+
+        <!-- FRANJA ANIMADA -->
+
+        <div class="marquee">
+
+            <div>
+
+                BEYOND ORDINARY CARE ✳
+                HAIR STYLING ✳
+                SKIN CARE ✳
+                BODY CARE ✳
+
+                BEYOND ORDINARY CARE ✳
+                HAIR STYLING ✳
+                SKIN CARE ✳
+                BODY CARE ✳
+
+            </div>
+
+        </div>
+
+
+        <!-- CATÁLOGO EN COLUMNAS -->
+
+        <section class="collection section" id="collection">
+
+            <div class="section-heading reveal">
+
+                <div>
+
+                    <span class="eyebrow">
+
+                        01 / THE COLLECTION
+
+                    </span>
+
+                    <h2>
+
+                        FIND YOUR<br>
+
+                        <em>FORMA.</em>
+
+                    </h2>
+
+                </div>
+
+                <p>
+
+                    Diferentes productos.
+                    Diferentes experiencias.
+                    Una sola identidad.
+
+                </p>
+
+            </div>
+
+            <div class="catalog-toolbar">
+
+                <div class="filters" id="filters"></div>
+
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="Buscar un esencial..."
+                    aria-label="Buscar productos"
+                >
+
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+
+        </section>
+
+
+        <!-- EXPERIENCIA EDITORIAL -->
+
+        <section class="experience" id="experience">
+
+            <div class="experience-copy reveal">
+
+                <span class="eyebrow">
+
+                    02 / PRODUCT TECHNOLOGY
+
+                </span>
+
+                <h2>
+
+                    EVERY<br>
+
+                    DETAIL<br>
+
+                    <em>MATTERS.</em>
+
+                </h2>
+
+                <p>
+
+                    Explora cada ángulo. Descubre
+                    su presentación y conoce el
+                    producto antes de elegirlo.
+
+                </p>
+
+                <button class="primary" id="experienceOpen">
+
+                    Entrar al laboratorio 3D ↗
+
+                </button>
+
+            </div>
+
+            <div class="experience-art">
+
+                <div class="experience-ring"></div>
+
+                <div class="experience-ring second"></div>
+
+                <div class="editorial-bottle">
+
+                    <div class="editorial-cap"></div>
+
+                    <strong>FORMA.</strong>
+
+                    <small>THE DAILY RITUAL</small>
+
+                </div>
+
+                <span class="giant-number">360°</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- HISTORIA DE MARCA -->
+
+        <section class="story section" id="story">
+
+            <div class="reveal">
+
+                <span class="eyebrow">
+
+                    03 / OUR PHILOSOPHY
+
+                </span>
+
+                <h2>
+
+                    NOT JUST<br>
+
+                    <em>PERSONAL CARE.</em>
+
+                </h2>
+
+                <p>
+
+                    Tu rutina es parte de tu identidad.
+
+                    FORMA propone una nueva manera
+                    de entender el cuidado masculino:
+                    simple, consciente y personal.
+
+                </p>
+
+            </div>
+
+            <div class="values">
+
+                <article class="reveal">
+
+                    <span>01</span>
+
+                    <h3>DEFINE.</h3>
+
+                    <p>Encuentra tu propio estilo.</p>
+
+                </article>
+
+                <article class="reveal">
+
+                    <span>02</span>
+
+                    <h3>CARE.</h3>
+
+                    <p>Construye tu rutina diaria.</p>
+
+                </article>
+
+                <article class="reveal">
+
+                    <span>03</span>
+
+                    <h3>EVOLVE.</h3>
+
+                    <p>El cuidado empieza contigo.</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREGUNTAS FRECUENTES -->
+
+        <section class="section faq">
+
+            <span class="eyebrow">04 / INFORMATION</span>
+
+            <h2>GOOD TO KNOW.</h2>
+
+            <details>
+
+                <summary>¿Cómo exploro un producto?</summary>
+
+                <p>
+
+                    Selecciona cualquier producto y utiliza
+                    los controles de rotación, zoom y apertura.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>¿Puedo comprar ahora?</summary>
+
+                <p>
+
+                    Esta versión permite simular pedidos.
+                    Los cobros reales todavía no están activos.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>¿Los ingredientes son definitivos?</summary>
+
+                <p>
+
+                    Las presentaciones son conceptuales.
+                    Las formulaciones se incorporarán cuando
+                    estén disponibles las fichas reales.
+
+                </p>
+
+            </details>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <div>
+
+            <a href="#home" class="logo">FORMA.</a>
+
+            <p>BEYOND ORDINARY CARE.</p>
+
+        </div>
+
+        <div>
+
+            <a href="#collection">Colecciones</a>
+
+            <a href="#experience">Experiencia 3D</a>
+
+            <a href="#story">Nuestra identidad</a>
+
+        </div>
+
+        <div>
+
+            <p>ECUADOR / USD</p>
+
+            <small>Concept Store — Beta 3.0</small>
+
+        </div>
+
+    </footer>
+
+
+    <!-- EXPLORADOR TRIDIMENSIONAL -->
+
+    <dialog id="productModal" class="product-modal">
+
+        <button class="modal-close" id="closeProduct">
+
+            ✕
+
+        </button>
+
+        <div class="lab">
+
+            <div class="lab-visual" id="labVisual">
+
+                <div class="lab-word" id="labWord">
+
+                    FORMA
+
+                </div>
+
+                <canvas id="detailCanvas"></canvas>
+
+                <div class="lab-instructions">
+
+                    ARRASTRA PARA GIRAR / RUEDA PARA ZOOM
+
+                </div>
+
+                <div class="hotspots">
+
+                    <button data-info="packaging">01</button>
+
+                    <button data-info="content">02</button>
+
+                    <button data-info="label">03</button>
+
+                </div>
+
+                <div id="hotspotInfo"></div>
+
+            </div>
+
+
+            <!-- INFORMACIÓN DEL PRODUCTO -->
+
+            <div class="lab-copy">
+
+                <span class="eyebrow">
+
+                    FORMA / INTERACTIVE LAB
+
+                </span>
+
+                <p id="detailCategory"></p>
+
+                <h2 id="detailName"></h2>
+
+                <p id="detailDescription"></p>
+
+                <div class="detail-size" id="detailSize"></div>
+
+                <h3 id="detailPrice"></h3>
+
+
+                <!-- CONTROLES 3D -->
+
+                <div class="control-group">
+
+                    <label for="zoomRange">
+
+                        Zoom del producto
+
+                    </label>
+
+                    <input
+                        type="range"
+                        id="zoomRange"
+                        min="0.7"
+                        max="1.8"
+                        value="1"
+                        step="0.05"
+                    >
+
+                    <label for="rotationRange">
+
+                        Rotación 360°
+
+                    </label>
+
+                    <input
+                        type="range"
+                        id="rotationRange"
+                        min="0"
+                        max="360"
+                        value="0"
+                    >
+
+                </div>
+
+                <div class="lab-buttons">
+
+                    <button id="explode">
+
+                        Abrir envase
+
+                    </button>
+
+                    <button id="autoRotate">
+
+                        Giro automático
+
+                    </button>
+
+                    <button id="resetView">
+
+                        Restablecer
+
+                    </button>
+
+                </div>
+
+
+                <!-- FICHAS DEL PRODUCTO -->
+
+                <details>
+
+                    <summary>Descripción</summary>
+
+                    <p id="detailUsage"></p>
+
+                </details>
+
+                <details>
+
+                    <summary>Ingredientes</summary>
+
+                    <p>
+
+                        Ficha de ingredientes pendiente
+                        de la formulación definitiva.
+
+                    </p>
+
+                </details>
+
+                <div class="quantity-control">
+
+                    <button id="minusQuantity">−</button>
+
+                    <span id="quantity">1</span>
+
+                    <button id="plusQuantity">+</button>
+
+                </div>
+
+                <button class="primary" id="detailAdd">
+
+                    Añadir a bolsa ↗
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
+
+    <!-- CARRITO -->
+
+    <div id="overlay" hidden></div>
+
+    <aside id="cart" hidden>
+
+        <div class="cart-heading">
+
+            <h2>Tu bolsa.</h2>
+
+            <button id="closeCart">✕</button>
+
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-summary">
+
+            <div class="subtotal">
+
+                <span>Subtotal</span>
+
+                <strong id="subtotal">$0.00</strong>
+
+            </div>
+
+            <button class="primary" id="checkout">
+
+                Continuar compra ↗
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CHECKOUT DEMOSTRATIVO -->
+
+    <dialog id="checkoutModal">
+
+        <button class="modal-close" id="closeCheckout">
+
+            ✕
+
+        </button>
+
+        <form id="checkoutForm">
+
+            <span class="eyebrow">SECURE CHECKOUT / DEMO</span>
+
+            <h2>Finaliza tu pedido.</h2>
+
+            <p>Simulación. No introduzcas datos bancarios reales.</p>
+
+            <label>
+
+                Nombre de prueba
+
+                <input required name="name">
+
+            </label>
+
+            <label>
+
+                Correo de prueba
+
+                <input required type="email" name="email">
+
+            </label>
+
+            <label>
+
+                Ciudad
+
+                <input required name="city">
+
+            </label>
+
+            <label>
+
+                Método
+
+                <select name="method">
+
+                    <option>Tarjeta — Demo</option>
+
+                    <option>Transferencia — Demo</option>
+
+                </select>
+
+            </label>
+
+            <h3 id="checkoutTotal"></h3>
+
+            <button class="primary">
+
+                Simular compra ↗
+
+            </button>
+
+        </form>
+
+        <div id="orderSuccess" hidden></div>
+
+    </dialog>
+
+
+    <!-- NOTIFICACIONES -->
+
+    <div id="toast" role="status"></div>
+
+</body>
+
+</html>
